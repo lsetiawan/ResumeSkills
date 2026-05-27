@@ -1,0 +1,11 @@
+# Local review helpers (not part of the plugin)
+review-report.md
+optimize-skills.sh
+review-skills.sh
+
+# Editor / OS
+.DS_Store
+*.swp
+*.swo
+.idea/
+.vscode/

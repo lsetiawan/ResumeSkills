@@ -1,370 +1,128 @@
 ---
 name: linkedin-profile-optimizer
-description: Optimize LinkedIn profile for searchability, recruiter visibility, and engagement
+description: Rewrite LinkedIn headline, About section, and Experience entries for recruiter searchability, keyword optimization, and profile completeness. Use when the user mentions LinkedIn, LinkedIn profile, LinkedIn headline, LinkedIn SEO, About section, recruiter search, professional brand, or job-search profile.
 ---
 
 # LinkedIn Profile Optimizer
 
-## When to Use This Skill
+## Workflow
 
-Use this skill when the user wants to:
-- Optimize their LinkedIn profile for job searching
-- Improve LinkedIn visibility and searchability
-- Sync their resume with their LinkedIn profile
-- Attract recruiters and job opportunities
-- Mentions: "LinkedIn", "LinkedIn profile", "optimize LinkedIn", "LinkedIn headline", "recruiter"
+1. **Gather inputs** — confirm with user: current profile content, target role(s), key keywords from target job descriptions.
+2. **Audit current profile** — note completeness (photo, headline, About, current role, two past positions, ≥5 skills, ≥50 connections) and surface gaps.
+3. **Rewrite headline** using the Headline Formula below; verify ≤ 220 characters.
+4. **Rewrite About section** using the Structure below; verify 1,500-2,000 characters; ensure first ~300 characters hook the reader (only that much shows before "see more").
+5. **Optimize Experience entries** — 2-3 sentence role descriptions + 4-6 achievement bullets each.
+6. **Add target keywords** — same JD keywords across Headline, About, Experience, Skills.
+7. **Validate** — Headline ≤ 220 chars, About 1,500-2,000 chars, target keywords appear in ≥ 3 sections, profile completeness "All-Star".
+8. **Present** — deliver in Output Format below.
 
-## Core Capabilities
+## Headline Formula
 
-- Optimize headline for searchability
-- Write compelling About/Summary sections
-- Structure Experience section for impact
-- Improve profile completeness score
-- Add relevant keywords for recruiter searches
-- Align LinkedIn with resume while leveraging platform differences
-
-## LinkedIn vs. Resume: Key Differences
-
-| Aspect | Resume | LinkedIn |
-|--------|--------|----------|
-| Length | 1-2 pages | Unlimited |
-| Tone | Formal | More conversational |
-| Keywords | Job-specific | Industry-wide |
-| Audience | One specific employer | All recruiters |
-| Updates | Per application | Always current |
-| Personality | Minimal | Show more |
-
-## Profile Section Optimization
-
-### 1. Profile Photo
-
-**Requirements:**
-- Professional headshot (not casual photo)
-- Face takes up 60% of frame
-- Neutral or branded background
-- Good lighting, high resolution
-- Appropriate attire for your industry
-- Friendly expression (slight smile)
-
-**Impact:** Profiles with photos get 21x more views
-
-### 2. Background Banner
-
-**Best Practices:**
-- Use a professional design or industry-related image
-- Can include personal branding elements
-- Size: 1584 x 396 pixels
-- Avoid busy patterns that distract from your photo
-
-**Options:**
-- Company brand (if appropriate)
-- Industry-related imagery
-- Professional abstract design
-- Personal brand statement
-
-### 3. Headline (Most Important for Searchability)
-
-**Character Limit:** 220 characters
-
-**Formula:** [Role] | [Key Expertise] | [Value Proposition]
+`[Role] | [Key Expertise] | [Value Proposition]`
 
 **Examples:**
+- `Senior Product Manager | B2B SaaS | Driving 0→1 Products from Concept to $10M ARR`
+- `Data Scientist | Machine Learning & Analytics | Turning Data into Business Decisions`
+- `Software Engineer | Python, AWS, Kubernetes | Building Scalable Systems at Fortune 500`
+- `Marketing Director | Growth & Brand Strategy | 3× Revenue Growth at Series B Startups`
 
-❌ **Weak Headlines:**
-- "Looking for opportunities"
-- "Unemployed Product Manager"
-- "Student at University"
-- "Open to work"
+Avoid: "Looking for opportunities", "Open to work", "Unemployed [role]", "Student at University" as standalone headlines.
 
-✅ **Strong Headlines:**
-```
-Senior Product Manager | B2B SaaS | Driving 0→1 Products from Concept to $10M ARR
-
-Data Scientist | Machine Learning & Analytics | Turning Data into Business Decisions
-
-Software Engineer | Python, AWS, Kubernetes | Building Scalable Systems at Fortune 500
-
-Marketing Director | Growth & Brand Strategy | 3x Revenue Growth at Series B Startups
-```
-
-**Keyword Strategy:**
-Include terms recruiters search for:
-- Your job title (and variations)
-- Key skills (languages, tools, methodologies)
-- Industry terms
-- Certifications
-
-### 4. About Section (Summary)
-
-**Character Limit:** 2,600 characters
-**Recommended Length:** 1,500-2,000 characters (3-5 paragraphs)
-
-**Structure:**
+## About Section Structure
 
 ```
-[HOOK - Compelling first line that shows up in preview]
+[HOOK — first line that shows in preview]
 
-[PARAGRAPH 1: Who you are and what you do]
+[Para 1: Who you are and what you do]
 
-[PARAGRAPH 2: Your key achievements and specialties]
+[Para 2: Key achievements with metrics]
 
-[PARAGRAPH 3: What you're looking for or passionate about]
+[Para 3: What you're looking for / passionate about]
 
-[SKILLS LIST: Core competencies, searchable keywords]
+Key skills: [10-15 searchable keywords]
 
-[CALL TO ACTION: How to reach you]
+[CTA: how to reach you]
 ```
 
-**Example:**
+- Total length: 1,500-2,000 characters (max 2,600)
+- First ~300 characters MUST hook — only that much shows before "see more"
+
+## Experience Entry Structure
 
 ```
-I help SaaS companies turn product ideas into revenue.
+[Title]
+[Company] · Full-time
+[Date range] · [Tenure]
+[Location] · [Hybrid/Remote/On-site]
 
-For the past 8 years, I've been building products that people actually want to use. From a payments platform that processed $50M monthly to a developer tool used by 100K+ engineers, I've led cross-functional teams from idea to launch and beyond.
+[2-3 sentence role description with scope]
 
-What I do best:
-→ Transform ambiguous customer problems into clear product roadmaps
-→ Build and lead high-performing product teams
-→ Drive growth through data-informed decision making
-→ Bridge technical and business stakeholders
+• Achievement bullet with quantified result
+• Achievement bullet with quantified result
+• Achievement bullet with quantified result
+• Achievement bullet with quantified result
 
-Currently, I'm a Senior Product Manager at [Company], where I lead our API platform serving 500+ enterprise customers. Previously, I led product at [Previous Company] through their Series B and 10x growth.
-
-Key skills: Product Strategy, Roadmap Planning, Agile/Scrum, User Research, A/B Testing, SQL, Data Analysis, Stakeholder Management, B2B SaaS, API Products
-
-Let's connect! I'm always happy to chat about product, SaaS, or career advice for aspiring PMs. Reach me at [email].
+Skills: [5-7 relevant skills tagged from your Skills list]
 ```
-
-**First Line is Crucial:**
-Only ~300 characters show before "see more" - make them count!
-
-### 5. Experience Section
-
-**Key Differences from Resume:**
-- Can be longer and more detailed
-- Should include media (presentations, links)
-- Can show personality
-- Update regularly (not just when job hunting)
-
-**For Each Role Include:**
-- Clear job title
-- Company (with logo linked)
-- Date range
-- Location
-- Description (2-3 sentences about the role)
-- 4-6 bullet points with achievements
-- Media attachments if available
-
-**Example:**
-
-```
-Senior Product Manager
-TechCorp Inc. · Full-time
-Jan 2021 - Present · 3 yrs 1 mo
-San Francisco, CA · Hybrid
-
-Leading product strategy for TechCorp's API Platform, serving 500+ enterprise customers and generating $20M ARR.
-
-• Grew platform revenue from $5M to $20M ARR by launching 3 new product lines and expanding into enterprise segment
-• Led cross-functional team of 15 (engineering, design, data) to deliver 25+ features with 95% on-time delivery rate  
-• Improved customer retention from 82% to 94% through proactive feature development based on usage analytics
-• Established product analytics framework using Amplitude, increasing feature adoption by 40%
-• Collaborated with sales team to close 50+ enterprise deals worth $10M+ by participating in technical sales calls
-
-Skills: Product Management · B2B SaaS · API Design · Agile Methodology · Stakeholder Management
-```
-
-### 6. Skills Section
-
-**Strategy:**
-- List up to 50 skills (use all 50!)
-- Order by relevance and endorsements
-- Get endorsements for top skills
-- Include both technical and soft skills
-
-**Categories to Include:**
-- Job-specific skills (Product Management, Data Analysis)
-- Tools (JIRA, Salesforce, Python)
-- Methodologies (Agile, Six Sigma)
-- Soft skills (Leadership, Communication)
-- Industry terms (B2B, SaaS, Enterprise)
-
-**Top 3 Featured Skills:**
-Choose your three most important, most endorsed skills
-
-### 7. Featured Section
-
-**Use For:**
-- Portfolio pieces
-- Published articles
-- Presentations
-- Media coverage
-- Important posts
-- Project highlights
-
-**Why It Matters:**
-Appears prominently on profile - showcase your best work
-
-### 8. Recommendations
-
-**Target:** 5-10 quality recommendations
-
-**Best Sources:**
-- Former managers
-- Direct reports
-- Cross-functional partners
-- Clients/customers
-
-**How to Get Them:**
-1. Give recommendations first
-2. Ask specific people directly
-3. Make it easy - suggest talking points
-4. Time it right (after successful project)
-
-## Keyword Optimization
-
-### Finding Keywords
-1. Search job descriptions for your target role
-2. Look at profiles of people in roles you want
-3. Use LinkedIn's Skills section suggestions
-4. Check industry publications for terminology
-
-### Keyword Placement
-Place keywords in:
-- Headline (highest weight)
-- About section (multiple times naturally)
-- Experience descriptions
-- Skills section
-- Recommendations (ask recommenders to use)
-
-### Search Algorithm Tips
-- Exact matches matter (use exact phrases)
-- Keyword density helps (repeat important terms)
-- Recent activity boosts visibility
-- Complete profiles rank higher
-- Engagement increases reach
-
-## Profile Completeness Checklist
-
-**All-Star Profile Requirements:**
-- ✅ Professional photo
-- ✅ Custom headline (not just job title)
-- ✅ Current position with description
-- ✅ Two past positions
-- ✅ Education
-- ✅ At least 5 skills
-- ✅ Industry and postal code
-- ✅ 50+ connections
-
-**Beyond All-Star:**
-- ✅ Custom background banner
-- ✅ Featured section populated
-- ✅ About section (1500+ characters)
-- ✅ Rich media in Experience
-- ✅ 500+ connections
-- ✅ Recommendations (5+)
-- ✅ All 50 skills listed
-- ✅ Volunteer experience
-- ✅ Certifications
-
-## Recruiter Visibility Settings
-
-### Open to Work Feature
-**Settings to configure:**
-- Job titles you're interested in
-- Location preferences
-- Start date
-- Job types (full-time, contract, etc.)
-
-**Visibility Options:**
-- All LinkedIn members (shows green badge)
-- Recruiters only (hidden, more discreet)
-
-### Profile Visibility
-Ensure these are ON:
-- Profile viewing options: Show full profile
-- Sharing profile edits: Your choice
-- Represent in LinkedIn Services: ON (if relevant)
-
-## Content Strategy
-
-### Why Post Content?
-- Increases profile visibility
-- Demonstrates expertise
-- Builds personal brand
-- Attracts opportunities
-
-### Content Types:
-1. Industry insights/opinions
-2. Professional lessons learned
-3. Career milestones
-4. Helpful resources
-5. Engagement with others' content
-
-### Posting Frequency:
-- Minimum: 1x per week
-- Optimal: 3-5x per week
-- Comment/engage: Daily
 
 ## Output Format
-
-When optimizing a LinkedIn profile:
 
 ```markdown
 # LINKEDIN PROFILE OPTIMIZATION
 
-## Current Profile Assessment
-**Completeness:** X%
-**Searchability Score:** X/10
-**Key Issues:** [List]
+## Audit
+Completeness: [%]
+Current pain points: [list]
 
 ## Optimized Sections
 
 ### Headline
-**Current:** [Their current headline]
-**Optimized:** [New headline with keywords]
+**Before:** [current]
+**After:** [new] ([N] chars / 220 limit)
 
 ### About Section
-[Full optimized About section text]
+[Full rewritten About section]
+**Length:** [N] characters (target: 1,500-2,000)
 
 ### Experience Improvements
-**[Company Name]**
-- Add: [Suggested additions]
-- Modify: [Suggested changes]
-- Media to add: [Suggestions]
+**[Company / Role]**
+- Description: [rewritten 2-3 sentences]
+- Bullets (4-6):
+  • [...]
+- Skills tagged: [list]
 
 ### Skills to Add
-[List of skills to add based on target roles]
+[Up to 50 skills, ordered by relevance]
 
-### Keywords Integrated
-[List of keywords added throughout profile]
+### Featured Section
+[Pieces to add: published article, case study, presentation]
+
+## Keywords Integrated
+[List with section locations]
 
 ## Action Items
-1. [ ] Update headline
-2. [ ] Rewrite About section
-3. [ ] Update current role description
-4. [ ] Add X skills
-5. [ ] Request X recommendations
-6. [ ] Add featured content
-7. [ ] Upload professional photo
+- [ ] Update headline
+- [ ] Rewrite About section
+- [ ] Update current role description
+- [ ] Add [N] skills
+- [ ] Request [N] recommendations
+- [ ] Add Featured content
+- [ ] Upload professional photo (if missing)
+- [ ] Enable Open to Work (recruiter-only visibility)
 ```
 
-## Resume-to-LinkedIn Sync
+## Quality Checklist
 
-### What to Keep the Same:
-- Core achievements and metrics
-- Job titles and dates
-- Key skills and qualifications
-- Overall career narrative
+- [ ] Headline ≤ 220 characters
+- [ ] About section between 1,500 and 2,000 characters
+- [ ] About first line is a hook (visible in 300-char preview)
+- [ ] Target keywords appear in ≥ 3 sections (Headline + About + Experience min)
+- [ ] Each Experience role has 4-6 achievement bullets with metrics
+- [ ] Skills section uses all 50 slots (ordered by relevance)
+- [ ] At least one Featured item (article, case study, presentation)
+- [ ] Profile photo and custom banner present
+- [ ] "All-Star" profile completeness achieved
+- [ ] Industry + location set; Open to Work configured (recruiter-only)
 
-### What to Expand:
-- More detail in descriptions
-- Additional context
-- More bullets per role
-- Personality and voice
-
-### What to Adjust:
-- Tone (more conversational)
-- Length (can be longer)
-- Keywords (broader than job-specific)
-- Call to action (add contact info)
+See [EXAMPLES.md](./EXAMPLES.md) for headline examples, full About-section sample, and Experience entries by role type.
+See [REFERENCE.md](./REFERENCE.md) for keyword strategy, search-algorithm tips, recruiter visibility settings, and recommendation request guidance.

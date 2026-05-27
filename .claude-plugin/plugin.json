@@ -1,0 +1,22 @@
+{
+  "name": "resume-skills",
+  "version": "1.0.0",
+  "description": "20 skills for resume optimization, job applications, interview prep, and career development — ATS scanning, bullet writing, cover letters, LinkedIn, salary negotiation, and more.",
+  "author": {
+    "name": "Resume Skills Contributors"
+  },
+  "homepage": "https://github.com/lsetiawan/ResumeSkills",
+  "repository": "https://github.com/lsetiawan/ResumeSkills",
+  "license": "MIT",
+  "keywords": [
+    "resume",
+    "cv",
+    "ats",
+    "job-search",
+    "career",
+    "cover-letter",
+    "linkedin",
+    "interview-prep",
+    "salary-negotiation"
+  ]
+}

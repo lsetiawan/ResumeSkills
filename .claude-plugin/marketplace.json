@@ -1,0 +1,19 @@
+{
+  "name": "resume-skills",
+  "owner": {
+    "name": "Resume Skills Contributors",
+    "url": "https://github.com/lsetiawan/ResumeSkills"
+  },
+  "metadata": {
+    "description": "20 skills for resume optimization, job applications, interview prep, and career development",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "resume-skills",
+      "source": "./",
+      "description": "ATS optimization, bullet writing, cover letters, LinkedIn, interview prep, salary negotiation, and more.",
+      "version": "1.0.0"
+    }
+  ]
+}
